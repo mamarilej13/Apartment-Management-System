@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+body{
+ min-height: 100vh;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+}
+
+.auth_container{
+    width: 500px;
+    height: 600px;
+    background-color: #F5F5F5;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+input[type=text], input[type=password]{
+    padding: 15px;
+    width: 100%;
+    margin: 10px 0;
+    border: 2px solid #4ADD82;
+}
+
+.submit_btn{
+    padding: 15px;
+    width: 100%;
+    margin-top: 25px;
+    border: none;
+    background-color: #4ADD82;
+    font-family: "Roboto", sans-serif;
+    color: white;
+    font-size: 15px;
+}
+
+.name_container{
+    display: flex;
+    gap: 10px
+}
+
+.name_container input{
+    flex: 1;
+    min-width: 0;
+}
+
+.auth_title{
+    margin: 25px 0;
+    text-align: center;
+}
+
+.bottom_text{
+    text-align: center;
+    margin-top: 25px;
+}
+
+.login{
+    height: 400px;
+}
+
+a{
+    text-decoration: none;
+    color: #4ADD82;
+}
